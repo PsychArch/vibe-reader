@@ -9,7 +9,7 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "fastapi==0.165.0",
-    "libtmux==0.62.0",
+    "libtmux==0.70.0",
     "uvicorn==0.54.0",
     "Pygments==2.20.0",
     "markdown==3.11.3",
