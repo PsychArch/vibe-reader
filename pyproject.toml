@@ -13,7 +13,7 @@ dependencies = [
     "uvicorn==0.54.0",
     "Pygments==2.20.0",
     "markdown==3.11.3",
-    "dulwich==1.2.21",
+    "dulwich==1.2.22",
     "pydantic==2.14.4",
 ]
 
